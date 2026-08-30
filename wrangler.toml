@@ -1,0 +1,14 @@
+name = "anilist-connect-bridge"
+main = "src/worker.js"
+compatibility_date = "2026-08-01"
+
+routes = [{ pattern = "anilist.crowquill.dev", custom_domain = true }]
+
+# created via `npx wrangler kv namespace create ENVELOPES`
+[[kv_namespaces]]
+binding = "ENVELOPES"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+[vars]
+# the numeric client ID of the "Silo AniList Sync (connect)" AniList application; set before deploying
+CLIENT_ID = "0"
