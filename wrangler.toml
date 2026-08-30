@@ -7,8 +7,8 @@ routes = [{ pattern = "anilist.crowquill.dev", custom_domain = true }]
 # created via `npx wrangler kv namespace create ENVELOPES`
 [[kv_namespaces]]
 binding = "ENVELOPES"
-id = "REPLACE_WITH_KV_NAMESPACE_ID"
+id = "d73591d68de94d07aaf880fbd1f74bf3"
 
 [vars]
 # the numeric client ID of the "Silo AniList Sync (connect)" AniList application; set before deploying
-CLIENT_ID = "0"
+CLIENT_ID = "49800"
